@@ -2,7 +2,7 @@
 ## Title: Forever Prices
 ## Notes: US Forever PvP Horde auction prices.
 ## Author: Atra3
-## Version: 1.0.20261229160022.1
+## Version: 1.0.20261229180020.1
 
 Prices.lua
 ForeverPrices.lua
